@@ -1,0 +1,3 @@
+Client,Symbol,Name,Sector,Quantity,Buy Price,Current Price,Market Value
+Client_1,AAPL,Apple,Tech,10,120,180,1800
+Client_1,MSFT,Microsoft,Tech,5,200,310,1550
